@@ -8,5 +8,5 @@ Email: dmac@glos.us
 * [IOOS QARTOD Documentation/Code](https://ioos.github.io/qartod/)
 * [IOOS QARTOD Project](https://ioos.noaa.gov/project/qartod/)
 
-* [GLOS "QARTOD 101" page](https://github.com/glos/glos-qartod/qartod101)
+* [GLOS "QARTOD 101" page](https://github.com/glos/glos-qartod/wiki/QARTOD-101)
 
