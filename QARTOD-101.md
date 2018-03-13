@@ -5,4 +5,6 @@
 
 ### Additional Links
 * [GLOS TDS](http://tds.glos.us/thredds/buoys/glos_buoys.html)
+
    Choose "Buoys Aggregations - QC", buoy of interest, then .ncml, then OpenDAP
+* [Jupyter Notebook](https://github.com/glos/QARTOD/blob/master/notebooks/plot_QARTOD_results.ipynb)
