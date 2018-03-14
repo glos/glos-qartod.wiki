@@ -2,7 +2,7 @@
 
 * [QARTOD 101 Presentation Slides]
 * [QARTOD 101 Presentation Video]
-* [GLOS QARTOD threshold spreadsheet]
+* [GLOS QARTOD threshold spreadsheet (example)](https://drive.google.com/open?id=1ecKgxdTph2RwndHqlPIZ6TWpvYU-Y-Fe)
 
 ### Additional Links
 * [GLOS TDS](http://tds.glos.us/thredds/catalog/buoy_agg_standard_qc/catalog.html)  
