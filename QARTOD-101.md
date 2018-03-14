@@ -1,7 +1,7 @@
 ### Documentation from QARTOD 101 presentation/webinar
 
-* [QARTOD 101 Presentation Slides]
-* [QARTOD 101 Presentation Video]
+* [QARTOD 101 Presentation Slides](https://drive.google.com/open?id=1GT5S8HLR6uQU4nmrz4DV-1RmIcQJfmFP)
+* [QARTOD 101 Presentation Video]_pending_
 * [GLOS QARTOD threshold spreadsheet (example)](https://drive.google.com/open?id=1ecKgxdTph2RwndHqlPIZ6TWpvYU-Y-Fe)
 
 ### Additional Links
