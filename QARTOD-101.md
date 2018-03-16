@@ -14,11 +14,13 @@
 
 ### Questions and Comments from the webinar
 Q: Many of these things are above our level of computer expertise.   Do we provide you the numbers and you institute the tests? 
+
 A: Yes we institute the test. We'll talk about it.
 
 Q: Is the test parameter spreadsheet (or an updated copy) on the github site or elsewhere?
 
 Q: Does hourly qartod testing mean all data is delayed at least an hour for GLOS products, eg HABS portal? 
+
 A: No, flags are delayed, data are available.
 
 Q: I have a couple comments about high dissolved oxygen levels in Lake Erie stations which are being  flagged at various times during blooms... who's the best contact to discuss that and other  test thresholds with?
