@@ -5,14 +5,15 @@
 
 * [GLOS QARTOD threshold spreadsheet (example)](https://drive.google.com/open?id=1ecKgxdTph2RwndHqlPIZ6TWpvYU-Y-Fe) 
 
-* [QARTOD 101 Survey Results](https://drive.google.com/open?id=1CUjnBkgcMFPimJwMnCwiY98IDNO4zUy6)
-
 ### Additional Links
 * [GLOS TDS](http://tds.glos.us/thredds/catalog/buoy_agg_standard_qc/catalog.html)  
   > _Choose buoy of interest, then .ncml, then OpenDAP_
 * [Jupyter Notebook](https://github.com/glos/QARTOD/blob/master/notebooks/plot_QARTOD_results.ipynb)
 
 ### Questions and Comments from the webinar
+
+* [QARTOD 101 Survey Results](https://drive.google.com/open?id=1CUjnBkgcMFPimJwMnCwiY98IDNO4zUy6)
+
 Q: Many of these things are above our level of computer expertise.   Do we provide you the numbers and you institute the tests? 
 A: Yes we institute the test. We'll talk about it.
 
