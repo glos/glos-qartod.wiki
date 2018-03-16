@@ -12,7 +12,7 @@
   > _Choose buoy of interest, then .ncml, then OpenDAP_
 * [Jupyter Notebook](https://github.com/glos/QARTOD/blob/master/notebooks/plot_QARTOD_results.ipynb)
 
-###Questions and Comments from the webinar
+### Questions and Comments from the webinar
 Q: Many of these things are above our level of computer expertise.   Do we provide you the numbers and you institute the tests?
 A: Yes we institute the test. We'll talk about it.
 
